@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import LudoBoard from "./LudoBoard.jsx";
+import TodoForm from "./TodoForm.jsx";
 import ToDoList  from './ToDoList.jsx';
 import './App.css'
 
@@ -7,7 +7,8 @@ function App() {
 
   return (
     <>
-      <ToDoList/>
+      {/* <ToDoList/> */}
+      <TodoForm/>
     </>
   )
 }
