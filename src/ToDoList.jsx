@@ -41,8 +41,6 @@ let inputStyles = {
     padding:"0.55rem 0.76rem",
     fontSize:"16px"
 }
-
-
     
     return (
         <div>
